@@ -90,17 +90,6 @@ Data-Visualization/
 
 ---
 
-## AI Tool Disclosure
-
-This project was completed with the assistance of the following generative AI tools, cited per APA (September 2025) guidelines:
-
-- **Google Gemini (Gemini 3.1 Pro)** — Used for code generation, Python visualization scripting, and paper drafting support.
-- **Anthropic Claude (Claude Sonnet 4.6)** — Used for paper drafting, editing, accuracy review, and rubric alignment.
-
-All analytical claims were independently verified against the actual dataset.
-
----
-
 ## References
 
 - Anthropic. (2026, June 11–13). *Week 9 Visual Analytics Lab — paper drafting, editing, and accuracy review* [Generative AI chat]. Claude (Claude Sonnet 4.6). https://www.anthropic.com
