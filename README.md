@@ -90,11 +90,24 @@ Data-Visualization/
 
 ---
 
+## AI Tool Disclosure
+
+This project was completed with the assistance of the following generative AI tools, cited per APA (September 2025) guidelines:
+
+- **Google Gemini (Gemini 3.1 Pro)** — Used for code generation, Python visualization scripting, and paper drafting support.
+- **Anthropic Claude (Claude Sonnet 4.6)** — Used for paper drafting, editing, accuracy review, and rubric alignment.
+
+All analytical claims were independently verified against the actual dataset.
+
+---
+
 ## References
 
+- Anthropic. (2026, June 11–13). *Week 9 Visual Analytics Lab — paper drafting, editing, and accuracy review* [Generative AI chat]. Claude (Claude Sonnet 4.6). https://www.anthropic.com
 - Cairo, A. (2016). *The truthful art: Data, charts, and maps for communication.* New Riders.
 - Environmental Protection Agency. (2012). *EPA fuel economy data 2012* [Dataset]. https://www.fueleconomy.gov/feg/download.shtml
 - Few, S. (2009). *Now you see it: Simple visualization techniques for quantitative analysis.* Analytics Press.
+- Google. (2026, June 11–13). *Week 9 Visual Analytics Lab — code generation and Python visualization support* [Generative AI chat]. Gemini (Gemini 3.1 Pro). https://gemini.google.com
 - Shneiderman, B. (1996). The eyes have it. *Proceedings of the IEEE Symposium on Visual Languages*, 336–343.
 - Tufte, E. R. (2001). *The visual display of quantitative information* (2nd ed.). Graphics Press.
 - Ware, C. (2012). *Information visualization: Perception for design* (3rd ed.). Morgan Kaufmann.
